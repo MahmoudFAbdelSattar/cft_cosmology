@@ -2,7 +2,7 @@
 # Causal Field Theory: Cosmological Background and Observational Confrontation
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/) 
 [![DOI](https://img.shields.io/badge/DOI-pending-lightgrey.svg)]()
 
 A reproducible numerical pipeline for the cosmological sector of **Causal Field Theory (CFT)** — a self-contained extension of General Relativity rooted in the *Principle of Causal Optimality*. This repository provides the complete code and data used in the accompanying manuscript to obtain the frozen-branch solution, verify its internal consistency, and confront its predictions with the Pantheon+ compilation of Type Ia supernovae.
